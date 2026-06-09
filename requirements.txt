@@ -1,0 +1,9 @@
+# Polymarket Weather Trader — 依赖
+requests>=2.28.0
+numpy>=1.24.0
+pandas>=1.5.0
+matplotlib>=3.6.0
+scipy>=1.10.0
+plotly>=5.13.0
+schedule>=1.1.0
+tabulate>=0.9.0

@@ -1,0 +1,28 @@
+# 忽略虚拟环境、缓存、数据库、日志等
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# 数据文件（papertrade.json 保留，其他数据文件在CI中重新生成）
+data_storage/market_cache.json
+data_storage/price_history.db
+data_storage/weather_forecast.db
+data_storage/db/
+data_storage/logs/
+data_storage/signals_log.json
+data_storage/strategy_params.json
+data_storage/backtest_results.json
+data_storage/trade_log.json
+
+# 但保留 papertrade.json（虚拟盘状态需要在各次运行间持久化）
+!data_storage/papertrade.json
+
+# 图表报告
+data_storage/charts/
+
+# 调试文件
+data_storage/_*.py
+data_storage/_*.json

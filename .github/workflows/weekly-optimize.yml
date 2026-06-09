@@ -1,0 +1,39 @@
+name: 🧬 每周策略优化
+
+on:
+  schedule:
+    - cron: '0 0 * * 0'
+  workflow_dispatch:
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+      - run: pip install -r requirements.txt
+      - run: python papertrade.py 2>&1
+      - name: 策略优化
+        run: |
+          python -c "
+from pathlib import Path
+import sys
+sys.path.insert(0, '.')
+from engine.optimizer import StrategyOptimizer
+opt = StrategyOptimizer()
+result = opt.analyze_trade_patterns()
+print(result)
+" 2>&1
+      - name: 提交变更
+        run: |
+          git config user.name "weather-trader-bot"
+          git config user.email "bot@weather-trader.local"
+          git add data_storage/ -A
+          git diff --quiet && echo "无变更" || git commit -m "🧬 周优化 $(date -u '+%Y-%m-%d')"
+          git push

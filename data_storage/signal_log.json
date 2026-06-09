@@ -1,0 +1,162 @@
+[
+  {
+    "timestamp": "2026-06-09T04:34:07.790420+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.75,
+    "market_question": "Will the lowest temperature in Tokyo be 24\u00b0C or higher on Ju",
+    "current_price": 1.0,
+    "details_summary": "{'s1_weather': 0.75}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.792430+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will the highest temperature in Los Angeles be 82\u00b0F or highe",
+    "current_price": 0.0005,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.796426+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will Hong Kong have less than 350mm of precipitation in June",
+    "current_price": 0.07,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.813053+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will Hong Kong have 500mm or more of precipitation in June?",
+    "current_price": 0.385,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.821368+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will Hong Kong have between 375-400mm of precipitation in Ju",
+    "current_price": 0.255,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.823376+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will Hong Kong have between 475-500mm of precipitation in Ju",
+    "current_price": 0.26,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.825374+00:00",
+    "signal_type": "buy_no",
+    "confidence": 0.69,
+    "market_question": "Will the highest temperature in Los Angeles be 75\u00b0F or below",
+    "current_price": 0.56,
+    "details_summary": "{'s1_weather': 0.6900000000000002}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.828372+00:00",
+    "signal_type": "buy_no",
+    "confidence": 0.608,
+    "market_question": "Will the lowest temperature in Paris be 10\u00b0C on June 9?",
+    "current_price": 0.455,
+    "details_summary": "{'s1_weather': 0.6075}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.835911+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will Hong Kong have between 450-475mm of precipitation in Ju",
+    "current_price": 0.095,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.838909+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will Hong Kong have between 425-450mm of precipitation in Ju",
+    "current_price": 0.115,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.854959+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will Hong Kong have between 350-375mm of precipitation in Ju",
+    "current_price": 0.13,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.858956+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will Hong Kong have between 400-425mm of precipitation in Ju",
+    "current_price": 0.125,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.879002+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.285,
+    "market_question": "Will the highest temperature in Chicago be 96\u00b0F or higher on",
+    "current_price": 0.11,
+    "details_summary": "{'s1_weather': 0.28500000000000003}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.887537+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will London have between 70-80mm of precipitation in June?",
+    "current_price": 0.25,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.894563+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.295,
+    "market_question": "Will the highest temperature in Paris be 23\u00b0C on June 10?",
+    "current_price": 0.003,
+    "details_summary": "{'s1_weather': 0.2955}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.911099+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will London have 80mm or more of precipitation in June?",
+    "current_price": 0.14,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.915100+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will London have between 60-70mm of precipitation in June?",
+    "current_price": 0.265,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.918653+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will London have between 30-40mm of precipitation in June?",
+    "current_price": 0.12,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.921651+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will London have between 50-60mm of precipitation in June?",
+    "current_price": 0.275,
+    "details_summary": "{'s1_weather': 0.9}"
+  },
+  {
+    "timestamp": "2026-06-09T04:34:07.927161+00:00",
+    "signal_type": "buy_yes",
+    "confidence": 0.9,
+    "market_question": "Will London have between 40-50mm of precipitation in June?",
+    "current_price": 0.28,
+    "details_summary": "{'s1_weather': 0.9}"
+  }
+]

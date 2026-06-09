@@ -1,0 +1,17 @@
+{
+  "capital": 100.0,
+  "positions": [],
+  "closed_trades": [],
+  "equity_curve": [
+    {
+      "timestamp": "2026-06-09T06:00:00+00:00",
+      "equity": 100.0,
+      "cash": 100.0,
+      "positions": 0
+    }
+  ],
+  "audit_log": [
+    "\u91cd\u7f6e\uff1a\u6e05\u7a7a\u88ab\u9519\u8bef\u7ed3\u7b97\u6c61\u67d3\u7684\u6570\u636e\uff0c\u4ece$100\u91cd\u65b0\u5f00\u59cb"
+  ],
+  "last_updated": "2026-06-09T06:00:00+00:00"
+}
